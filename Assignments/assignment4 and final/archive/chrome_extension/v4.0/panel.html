@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>Threads 研究采集</title>
+<style>body{max-width:720px;margin:5vh auto;background:#f4f6f7;color:#193341;font:16px/1.6 system-ui;padding:20px}section{background:white;padding:24px;border-radius:16px;margin:16px 0}textarea,input,button{font:inherit;border:1px solid #b2c7c6;border-radius:7px;padding:8px}textarea{width:96%;margin:8px 0}button{cursor:pointer;background:#fff;margin:5px 3px}#start{background:#08685b;color:white}button:disabled{opacity:.45}pre{white-space:pre-wrap;font:14px/1.6 system-ui}small{color:#47616c}</style>
+<h1>Threads 研究采集 <small>4.0</small></h1>
+<section>关键词 · 每行一个<textarea id="words" rows="6">Jacky Liang
+梁杰财
+梁傑財
+梁杰才</textarea>
+纽约日期（含首尾两天）<br><input id="from" type="date" value="2026-12-11"> 至 <input id="to" type="date" value="2026-12-12">
+<p>连续 <input id="idle" type="number" min="2" value="20" style="width:65px"> 轮未发现新 ID 时换词，每轮约 4 秒。</p>
+<small>每个纽约日按午夜、正午分开搜索。逐帖核验，越界记录只留审计信息。搜索可能漏帖，也可能混入回复和引用。请保留控制台和新开的搜索页，采集时不要操作搜索页。每次开始会替换上一批本地缓存，请先导出。</small></section>
+<button id="start">开始新采集</button><button id="stop" disabled>停止并导出</button><button id="save">导出本地快照</button>
+<section><strong id="state">准备就绪</strong><pre id="progress"></pre><div id="download"></div></section>
+<script src="core.js"></script><script src="panel.js"></script>

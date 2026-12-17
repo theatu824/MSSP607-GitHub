@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Threads 研究采集 · 纽约时间","version":"5.0","permissions":["scripting","storage","unlimitedStorage","downloads"],"host_permissions":["https://www.threads.com/*","https://threads.com/*","https://www.threads.net/*"],"background":{"service_worker":"worker.js"},"action":{"default_title":"打开采集控制台"}}
